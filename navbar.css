@@ -1,0 +1,58 @@
+body,
+html {
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+    font-family: 'Montserrat', sans-serif;
+    background: linear-gradient(to bottom, #0d0d2b, #000000);
+    color: white;
+}
+
+#AnimationScreen {
+    height: 80vh;
+    width: 100vw;
+    margin-top: 20vh;
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    flex-direction: column;
+}
+
+/* Custom scrollbar styling */
+::-webkit-scrollbar {
+    width: 6px;
+}
+
+::-webkit-scrollbar-track {
+    background: #0C0C27;
+}
+
+::-webkit-scrollbar-thumb {
+    background: red;
+    border-radius: 6px;
+}
+
+.navbar {
+    position: fixed;
+    top: 40px;
+    left: 20px;
+    right: 20px;
+    padding: 10px 20px;
+    margin: 0 60px;
+    display: flex;
+    justify-content: space-between;
+    font-size: 16px;
+    align-items: center;
+}
+
+.navbar a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: 600;
+    margin: 0 15px;
+    transition: color 0.3s;
+}
+
+.navbar a:hover {
+    color: red;
+}

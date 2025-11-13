@@ -1,0 +1,164 @@
+#AnimationScreen #LinkList {
+    margin-top: 2%;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    height: 20%;
+}
+
+#AnimationScreen .nodeCntn {
+    width: 150px;
+    height: 180px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    animation: scaleUp 0.5s ease-out forwards;
+}
+
+@keyframes scaleUp {
+    from {
+        transform: scale(0);
+    }
+
+    to {
+        transform: scale(1);
+    }
+}
+
+#AnimationScreen .nodeCntn .pointer {
+    height: 25%;
+    width: 98%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: blue;
+}
+
+#AnimationScreen .nodeCntn .addressCntn {
+    height: 25%;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-width: 2px 2px 0 2px;
+    border-color: #fff;
+    border-style: solid;
+    transition: all 0.5s ease;
+}
+
+#AnimationScreen .nodeCntn .node {
+    height: 30%;
+    width: 103%;
+    transition: all 0.5s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.nodeCntn .node .data,
+.nodeCntn .node .next {
+    background-color: black;
+    height: 100%;
+    width: 50%;
+    border-width: 2px 2px 2px 2px;
+    border-color: #fff;
+    border-style: solid;
+    transition: all 0.5s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.nodeCntn .node .next {
+    background-color: #0b9cf8;
+    border-width: 2px 2px 2px 0;
+    color: black;
+}
+
+#AnimationScreen .nodeCntn .variableCntn {
+    height: 20%;
+    width: 98%;
+    transition: all 0.5s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.nodeCntn .variableCntn .data,
+.nodeCntn .variableCntn .next {
+    height: 100%;
+    width: 50%;
+    color: red;
+    transition: all 0.5s ease;
+    display: flex;
+    align-items: end;
+    justify-content: center;
+}
+
+.arrow {
+    display: flex;
+    animation: fadeIn 1s ease-out 1s forwards;
+    opacity: 0;
+}
+
+.arrow svg {
+    margin-top: 100%;
+    height: 50px;
+    width: 50px;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 100;
+    }
+}
+
+#AnimationScreen .nodeCntn .nodeCntnDataSelected {
+    border-width: 2px 2px 2px 2px;
+    border-color: orange;
+    color: orange;
+}
+
+#AnimationScreen .nodeCntn .nodeCntnNextSelected {
+    border-width: 2px 2px 2px 0;
+    border-color: orange;
+}
+
+#AnimationScreen .nodeCntn .addressCntnSelected {
+    border-width: 2px 2px 0 2px;
+    border-color: orange;
+    background-color: orange;
+    color: #fff;
+}
+
+#AnimationScreen .nodeCntn .pointerSelected {
+    color: orange;
+}
+
+#AnimationScreen .nodeCntn .nodeCntnDataClick {
+    border-width: 2px 2px 2px 2px;
+    border-color: greenyellow;
+}
+
+#AnimationScreen .nodeCntn .nodeCntnNextClick {
+    border-width: 2px 2px 2px 0;
+    border-color: greenyellow;
+}
+
+#AnimationScreen .nodeCntn .addressCntnClick {
+    border-width: 2px 2px 0 2px;
+    border-color: greenyellow;
+    background-color: greenyellow;
+    color: #fff;
+}
+
+#AnimationScreen .nodeCntn .pointerClick {
+    color: greenyellow;
+}
+

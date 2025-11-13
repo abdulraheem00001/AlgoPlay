@@ -1,0 +1,169 @@
+/* ========== Wrapper & Base Styling ========== */
+.tooltip-wrapper {
+  font-family: sans-serif;
+  position: fixed; /* Container for positioning tooltips */
+  left: 20px;
+  bottom: 20px;
+}
+
+.tooltip-container {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+/* List item wrapper */
+.nav-link {
+  position: relative; /* Needed for absolute-positioned child tooltip */
+  display: inline-block;
+}
+
+/* Main button that opens the tooltip */
+.tooltip-tab {
+  background-color: #021624;
+  color: white;
+  padding: 15px 20px;
+  border: 1px solid #00c1d5;
+  cursor: pointer;
+  text-transform: uppercase;
+  font-size: 14px;
+  transition: background-color 0.3s;
+}
+
+/* ========== Main Tooltip Styling ========== */
+.tooltip {
+  position: absolute;
+  bottom: 120%; /* Show above the button */
+  left: 0;
+  transform: translateY(-10px); /* Initial offset */
+  opacity: 0;
+  pointer-events: none;
+  background-color: #021624;
+  border: 1px solid #00c1d5;
+  padding: 10px 0;
+  min-width: 180px;
+  z-index: 10;
+}
+
+/* Show tooltip on hover */
+.nav-link:hover .tooltip,
+.tooltip:hover {
+  opacity: 1;
+  pointer-events: auto;
+  transform: translateY(-5px);
+}
+
+/* Small triangle below the tooltip */
+.tooltip::after {
+  content: "";
+  position: absolute;
+  bottom: -13px;
+  left: -1px;
+  width: 12px;
+  height: 12px;
+  background: #00c1d5;
+  clip-path: polygon(50% 100%, 0% 0%, 100% 0%);
+}
+
+/* ========== Tooltip Menu Items ========== */
+.tooltip-menu-with-icon {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+/* Container for each button + nested tooltip */
+.tooltip-link {
+  position: relative;
+}
+
+/* Buttons inside the tooltip */
+.tooltip-links {
+  background: none;
+  border: none;
+  color: white;
+  text-align: left;
+  padding: 10px 16px;
+  width: 100%;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+/* ========== Nested Tooltip Styling ========== */
+
+/* Show nested tooltip when hovering over a tooltip-link */
+.has-nested:hover .nested-tooltip {
+  opacity: 1;
+  pointer-events: auto;
+  transform: translateX(-5px);
+}
+
+/* Nested tooltip (right-side form) */
+.nested-tooltip {
+  position: absolute;
+  top: 0;
+  left: 100%; /* Appear to the right of parent */
+  margin-left: 5px;
+  background-color: #021624;
+  border: 1px solid #00c1d5;
+  padding: 10px;
+  min-width: 220px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  opacity: 0;
+  pointer-events: none;
+  transition: 0.3s ease;
+  z-index: 20;
+}
+
+/* ========== Nested Form Styling ========== */
+.nested-form {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+}
+
+/* Input field inside nested tooltip */
+.nested-form input {
+  flex: 1;
+  padding: 6px 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+/* Submit button inside nested tooltip */
+.nested-form button {
+  padding: 6px 12px;
+  background-color: #00c1d5;
+  border: none;
+  color: white;
+  cursor: pointer;
+  border-radius: 4px;
+  transition: background-color 0.3s;
+}
+
+/* Hover effect for the nested submit button */
+.nested-form button:hover {
+  background-color: #0095a8;
+}
+
+.tooltip-links:hover {
+  background-color: #033247;
+}
+
+/* Each option inside the tooltip */
+.tooltip-link {
+  border-bottom: 1px solid #033247;
+}
+
+/* Remove bottom border from the last option */
+.tooltip-link:last-child {
+  border-bottom: none;
+}
+
+/* Change color slightly on hover */
+.tooltip-tab:hover {
+  background-color: #033247;
+}

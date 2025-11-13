@@ -1,0 +1,86 @@
+#AnimationScreen {
+    position: relative;
+}
+
+#console {
+    position: absolute;
+    bottom: 20px;
+    right: 20px;
+    width: 50%;
+    height: 50%;
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    justify-content: end;
+    gap: 5%;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+.code-container {
+    background-color: #171717;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+    width: 95%;
+    overflow-y: auto;
+    font-family: 'Courier New', Courier, monospace;
+    color: #ffffff;
+    font-size: 0.8em;
+    border: 2px solid #2d2d2d;
+}
+
+.code-line {
+    display: flex;
+    align-items: center;
+    padding: 2px 5px;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+.code-line:hover,
+.code-line.selected {
+    background-color: #444;
+}
+
+.code-line span {
+    white-space: pre;
+    flex: 1;
+}
+
+#errorMessageCntn {
+    color: #0b9cf8;
+    background-color: #cff2fe;
+    padding: 15px;
+    margin-top: 10px;
+    border-radius: 5px;
+    width: 95%;
+    transition: all 0.5s ease;
+    border: 2px solid #0b9cf8;
+    font-weight: bold;
+    /* display: none; */
+}
+
+#errorMessageCntn.visible {
+    display: block;
+}
+
+
+/* .keyword {
+        color: #569cd6;
+    }
+
+    .datatype {
+        color: #4ec9b0;
+    }
+
+    .comment {
+        color: #6a9955;
+    }
+
+    .string {
+        color: #d69d85;
+    }
+
+    .function {
+        color: #dcdcaa;
+    } */

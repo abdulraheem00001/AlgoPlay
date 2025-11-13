@@ -1,0 +1,65 @@
+#AnimationScreen #array {
+    display: flex;
+    flex-direction: row;
+    height: 40%;
+}
+
+#AnimationScreen #array #arrayContainer {
+
+    display: flex;
+    flex-direction: column;
+}
+
+#AnimationScreen #array #arrayContainer .value {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 30%;
+    width: 100%;
+    font-size: 1.4em;
+    font-weight: bold;
+    border-width: 2px 2px 2px 0;
+    border-color: #fff;
+    border-style: solid;
+    transition: all 0.5s ease;
+}
+
+#AnimationScreen #array #arrayContainer .index {
+    font-size: 1.1em;
+    color: red;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    padding-top: 15px;
+}
+
+#AnimationScreen #array #arrayContainer .pointer {
+    height: 20%;
+    width: 4vw;
+    /* padding-bottom: 10px; */
+    font-size: 1.1;
+    color: blue;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+}
+
+#AnimationScreen #array #arrayContainer .front {
+    border-width: 2px 2px 2px 2px;
+}
+
+#AnimationScreen #array #arrayContainer .selected1 {
+    border-width: 2px 2px 2px 0;
+    border-color: greenyellow;
+    background-color: greenyellow;
+    color: #fff;
+}
+
+#AnimationScreen #array #arrayContainer .selected2 {
+    border-width: 2px 2px 2px 0;
+    border-color: orange;
+    background-color: orange;
+    color: #fff;
+}

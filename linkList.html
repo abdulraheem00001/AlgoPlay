@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="navbar.css">
+    <link rel="stylesheet" href="linkList.css">
+    <link rel="stylesheet" href="menu.css">
+    <link rel="stylesheet" href="codeContainer.css">
+    <title>Document</title>
+</head>
+
+<body>
+    <div class="navbar">
+        <div class="logo">
+            <a href="#" style="font-size: 20px;">AlgoPlay</a>
+        </div>
+        <div class="nav-links">
+            <a href="#">Home</a>
+            <a href="linkList.html">Single LinkList</a>
+            <a href="index.html">Array</a>
+            <a href="#">Contact</a>
+        </div>
+    </div>
+
+    <div id="AnimationScreen">
+    </div>
+
+    <div class="tooltip-wrapper">
+        <ul class="tooltip-container">
+            <li class="nav-link">
+                <!-- Main trigger -->
+                <div class="tooltip-tab">Functions</div>
+
+                <!-- Main tooltip -->
+                <div class="tooltip">
+                    <ul class="tooltip-menu-with-icon">
+                        <!-- Tooltip item with nested form -->
+                        <li class="tooltip-link has-nested">
+                            <button class="tooltip-links">Create</button>
+                            <div class="nested-tooltip">
+                                <form class="nested-form">
+                                    <input type="text" id="createInput" placeholder="Enter size between (1 - 7)"
+                                        required />
+                                    <button type="button" id="createBtn">Create</button>
+                                </form>
+                            </div>
+                        </li>
+                        <li class="tooltip-link has-nested">
+                            <button class="tooltip-links">Insert At Head</button>
+                            <div class="nested-tooltip">
+                                <form class="nested-form">
+                                    <input type="text" id="insertAtHeadInput" placeholder="Enter value" required />
+                                    <button type="button" id="insertAtHeadBtn">Insert</button>
+                                </form>
+                            </div>
+                        </li>
+                        <li class="tooltip-link has-nested">
+                            <button class="tooltip-links">Insert At Tail</button>
+                            <div class="nested-tooltip">
+                                <form class="nested-form">
+                                    <input type="text" id="insertAtTailInput" placeholder="Enter value" required />
+                                    <button type="button" id="insertAtTailBtn">Insert</button>
+                                </form>
+                            </div>
+                        </li>
+                        <li class="tooltip-link has-nested">
+                            <button class="tooltip-links">Delete From Head</button>
+                            <div class="nested-tooltip">
+                                <form class="nested-form">
+                                    <button type="button" id="deleteFromHeadBtn">Delete</button>
+                                </form>
+                            </div>
+                        </li>
+                        <li class="tooltip-link has-nested">
+                            <button class="tooltip-links">Delete From Tail</button>
+                            <div class="nested-tooltip">
+                                <form class="nested-form">
+                                    <button type="button" id="deleteFromTailBtn">Delete</button>
+                                </form>
+                            </div>
+                        </li>
+                        <li class="tooltip-link has-nested">
+                            <button class="tooltip-links">Update</button>
+                            <div class="nested-tooltip">
+                                <form class="nested-form">
+                                    <input type="text" id="updateValueInput" placeholder="Enter value want to update"
+                                        required />
+                                    <input type="text" id="updateNewValueInput" placeholder="Enter new value"
+                                        required />
+                                    <button type="button" id="updateBtn">Update</button>
+                                </form>
+                            </div>
+                        </li>
+                        <li class="tooltip-link has-nested">
+                            <button class="tooltip-links">Search</button>
+                            <div class="nested-tooltip">
+                                <form class="nested-form">
+                                    <input type="text" id="searchInput" placeholder="Enter search value" required />
+                                    <button type="button" id="searchBtn">Go</button>
+                                </form>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </li>
+        </ul>
+    </div>
+
+    <div id="console">
+        <div id="errorMessageCntn">
+            <b>⚠</b> No Error Messages
+        </div>
+        <div class="code-container" id="codeContainer">
+        </div>
+    </div>
+
+    <script type="module" src="linkListFunctions.js"></script>
+    <script type="module" src="codeContainer.js"></script>
+</body>
+
+</html>
